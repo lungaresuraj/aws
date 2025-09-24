@@ -1,2 +1,1 @@
-# aws
-aws notes
+# AWS
